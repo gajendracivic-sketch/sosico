@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0b132b;
+  --color-navy-2: #111c3d;
+  --color-court: #1c3d8f;
+  --color-court-light: #2f5bd1;
+  --color-terra: #d94e34;
+  --color-terra-dark: #b83d27;
+  --color-offwhite: #f8fafc;
+  --color-carbon: #0f172a;
+  --color-line: #e2e8f0;
+
+  --font-heading: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--color-offwhite);
+    color: var(--color-carbon);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4, h5 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+  ::selection {
+    background: var(--color-terra);
+    color: white;
+  }
+}
+
+@utility tech-grid {
+  background-image:
+    linear-gradient(to right, rgb(226 232 240 / 0.7) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(226 232 240 / 0.7) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@utility tech-grid-dark {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@utility eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
