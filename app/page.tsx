@@ -8,6 +8,11 @@ import InteractiveLayerExplorer from "@/components/InteractiveLayerExplorer";
 import SectionHeading from "@/components/ui/SectionHeading";
 import StatsBand from "@/components/ui/StatsBand";
 import Reveal from "@/components/ui/Reveal";
+import SportsGrid from "@/components/sports/SportsGrid";
+import FactoryToFinish from "@/components/home/FactoryToFinish";
+import AudiencePaths from "@/components/home/AudiencePaths";
+import ContactBand from "@/components/home/ContactBand";
+import CourtVisualiser from "@/components/visualiser/CourtVisualiser";
 
 export default function Home() {
   return (
@@ -15,7 +20,27 @@ export default function Home() {
       <Hero />
       <CertBar />
 
-      <section className="relative bg-offwhite py-24 sm:py-32">
+      <section className="bg-offwhite py-24 sm:py-32">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <SectionHeading
+              eyebrow="Surfaces for every sport"
+              title="Courts, tracks and halls — engineered for the game played on them."
+              intro="Choose a sport to see the recommended build-up, the SOSICO products in every layer and the standards each surface is designed around."
+            />
+            <Reveal>
+              <Link href="/sports" className="group flex items-center gap-1.5 font-semibold text-court">
+                All sports <ArrowUpRight size={18} className="transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </Link>
+            </Reveal>
+          </div>
+          <div className="mt-12">
+            <SportsGrid />
+          </div>
+        </div>
+      </section>
+
+      <section className="relative bg-white py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SectionHeading
@@ -35,7 +60,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-white py-24 sm:py-32">
+      <section className="bg-offwhite py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <SectionHeading
             eyebrow="Three manufacturing divisions"
@@ -48,6 +73,8 @@ export default function Home() {
         </div>
       </section>
 
+      <FactoryToFinish />
+
       <section className="relative overflow-hidden bg-navy py-24 sm:py-28">
         <div className="tech-grid-dark absolute inset-0" />
         <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
@@ -57,6 +84,28 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <section className="bg-white py-24 sm:py-32">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <SectionHeading
+              eyebrow="Court colour visualiser"
+              title="Design your court in SOSICO colours."
+              intro="Pick a sport, colour each zone from our shade card and send the design to us for a quotation — or download it for your client."
+            />
+            <Reveal>
+              <Link href="/visualiser" className="group flex items-center gap-1.5 font-semibold text-court">
+                Open full visualiser <ArrowUpRight size={18} className="transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </Link>
+            </Reveal>
+          </div>
+          <Reveal className="mt-12">
+            <CourtVisualiser compact />
+          </Reveal>
+        </div>
+      </section>
+
+      <AudiencePaths />
 
       <section className="bg-offwhite py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
@@ -89,6 +138,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <ContactBand />
     </>
   );
 }

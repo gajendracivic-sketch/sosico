@@ -9,11 +9,11 @@ function Brookfield() {
   return (
     <svg viewBox="0 0 120 100" className="h-full w-full">
       <rect x="40" y="8" width="40" height="26" rx="4" {...Stroke} />
-      <text x="60" y="25" textAnchor="middle" fontFamily="var(--font-jetbrains)" fontSize="8" fill="#d94e34">cP</text>
+      <text x="60" y="25" textAnchor="middle" fontFamily="var(--font-jetbrains)" fontSize="8" fill="#4f8b2c">cP</text>
       <line x1="60" y1="34" x2="60" y2="70" {...Stroke} />
       <rect x="35" y="56" width="50" height="38" rx="3" {...Stroke} fill="#1c3d8f" fillOpacity="0.12" />
       <motion.g style={{ originX: "60px", originY: "75px" }} animate={{ scaleX: [1, -1, 1] }} transition={{ duration: 1.2, repeat: Infinity, ease: "linear" }}>
-        <rect x="52" y="70" width="16" height="9" rx="2" fill="#d94e34" />
+        <rect x="52" y="70" width="16" height="9" rx="2" fill="#4f8b2c" />
       </motion.g>
     </svg>
   );
@@ -24,8 +24,8 @@ function Taber() {
     <svg viewBox="0 0 120 100" className="h-full w-full">
       <ellipse cx="60" cy="72" rx="40" ry="12" {...Stroke} />
       <motion.ellipse cx="60" cy="70" rx="34" ry="9" fill="#1c3d8f" fillOpacity="0.15" stroke="#1c3d8f" strokeDasharray="4 4" animate={{ strokeDashoffset: [0, -32] }} transition={{ duration: 1, repeat: Infinity, ease: "linear" }} />
-      <rect x="28" y="44" width="12" height="22" rx="3" fill="#d94e34" />
-      <rect x="80" y="44" width="12" height="22" rx="3" fill="#d94e34" />
+      <rect x="28" y="44" width="12" height="22" rx="3" fill="#4f8b2c" />
+      <rect x="80" y="44" width="12" height="22" rx="3" fill="#4f8b2c" />
       <line x1="34" y1="44" x2="34" y2="20" {...Stroke} />
       <line x1="86" y1="44" x2="86" y2="20" {...Stroke} />
       <line x1="30" y1="20" x2="90" y2="20" {...Stroke} />
@@ -41,7 +41,7 @@ function Pendulum() {
       <path d="M30 22 A40 40 0 0 1 90 22" {...Stroke} strokeDasharray="2 3" />
       <motion.g style={{ originX: "60px", originY: "14px" }} animate={{ rotate: [38, -30, 38] }} transition={{ duration: 2.2, repeat: Infinity, ease: "easeInOut" }}>
         <line x1="60" y1="14" x2="60" y2="80" {...Stroke} />
-        <rect x="52" y="78" width="16" height="10" rx="2" fill="#d94e34" />
+        <rect x="52" y="78" width="16" height="10" rx="2" fill="#4f8b2c" />
       </motion.g>
       <circle cx="60" cy="14" r="4" fill="#0b132b" />
     </svg>
@@ -72,7 +72,7 @@ function Tensile() {
         <rect x="45" y="18" width="30" height="12" rx="2" fill="#0b132b" />
         <line x1="25" y1="24" x2="95" y2="24" {...Stroke} />
       </motion.g>
-      <motion.rect x="55" width="10" rx="2" fill="#d94e34" animate={{ y: [30, 16, 30], height: [40, 54, 40] }} transition={{ duration: 2.4, repeat: Infinity, ease: "easeInOut" }} />
+      <motion.rect x="55" width="10" rx="2" fill="#4f8b2c" animate={{ y: [30, 16, 30], height: [40, 54, 40] }} transition={{ duration: 2.4, repeat: Infinity, ease: "easeInOut" }} />
     </svg>
   );
 }
@@ -83,7 +83,7 @@ function Durometer() {
       <rect x="15" y="78" width="90" height="12" rx="2" fill="#2b6cb0" fillOpacity="0.4" />
       <motion.g animate={{ y: [0, 6, 0] }} transition={{ duration: 1.8, repeat: Infinity }}>
         <circle cx="60" cy="36" r="24" {...Stroke} />
-        <motion.line x1="60" y1="36" x2="60" y2="18" stroke="#d94e34" strokeWidth="2.5" style={{ originX: "60px", originY: "36px" }} animate={{ rotate: [-60, 40, -60] }} transition={{ duration: 1.8, repeat: Infinity }} />
+        <motion.line x1="60" y1="36" x2="60" y2="18" stroke="#4f8b2c" strokeWidth="2.5" style={{ originX: "60px", originY: "36px" }} animate={{ rotate: [-60, 40, -60] }} transition={{ duration: 1.8, repeat: Infinity }} />
         <line x1="60" y1="60" x2="60" y2="74" {...Stroke} />
       </motion.g>
     </svg>

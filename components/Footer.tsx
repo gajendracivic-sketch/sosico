@@ -51,6 +51,8 @@ export default function Footer() {
           <div>
             <p className="eyebrow text-white">Company</p>
             <ul className="mt-4 space-y-2.5 text-sm">
+              <li><Link href="/sports" className="hover:text-white">Surfaces by Sport</Link></li>
+              <li><Link href="/visualiser" className="hover:text-white">Court Colour Visualiser</Link></li>
               <li><Link href="/engineering" className="hover:text-white">Engineering & Tender Center</Link></li>
               <li><Link href="/engineering#library" className="hover:text-white">TDS / MSDS Library</Link></li>
               <li><Link href="/about" className="hover:text-white">Manufacturing & QC Lab</Link></li>

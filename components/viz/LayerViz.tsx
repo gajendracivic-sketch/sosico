@@ -13,7 +13,7 @@ const W = 560;
 const H = 260;
 let MONO = "500 10px ui-monospace, monospace";
 const NAVY = "#0b132b";
-const TERRA = "#d94e34";
+const TERRA = "#4f8b2c";
 
 type Ctx = CanvasRenderingContext2D;
 type Scene = (ctx: Ctx, t: number) => void;

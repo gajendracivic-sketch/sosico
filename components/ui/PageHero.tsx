@@ -1,12 +1,20 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Photo from "./Photo";
+import type { MediaKey } from "@/lib/media";
 
-type Props = { eyebrow: string; title: string; intro: string; children?: React.ReactNode };
+type Props = { eyebrow: string; title: string; intro: string; photo?: MediaKey; children?: React.ReactNode };
 
-export default function PageHero({ eyebrow, title, intro, children }: Props) {
+export default function PageHero({ eyebrow, title, intro, photo, children }: Props) {
   return (
     <section className="relative overflow-hidden bg-navy pb-16 pt-36 text-white sm:pb-20 sm:pt-40">
+      {photo && (
+        <>
+          <Photo name={photo} priority className="absolute inset-0" imgClassName="opacity-45" />
+          <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/85 to-navy/30" />
+        </>
+      )}
       <div className="tech-grid-dark absolute inset-0" />
       <div className="absolute -right-40 top-10 h-[420px] w-[420px] rounded-full bg-court/40 blur-[120px]" />
       <div className="absolute -left-20 bottom-0 h-[260px] w-[260px] rounded-full bg-terra/20 blur-[100px]" />

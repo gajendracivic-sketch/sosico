@@ -89,7 +89,7 @@ export default function SubstrateChecklist() {
           <div className="relative mx-auto mt-4 h-36 w-36">
             <svg viewBox="0 0 100 100" className="h-full w-full -rotate-90">
               <circle cx="50" cy="50" r="42" stroke="rgba(255,255,255,0.1)" strokeWidth="8" fill="none" />
-              <motion.circle cx="50" cy="50" r="42" stroke={pct === 1 ? "#22c55e" : "#d94e34"} strokeWidth="8" fill="none" strokeLinecap="round" animate={{ pathLength: pct }} initial={{ pathLength: 0 }} transition={{ type: "spring", stiffness: 120, damping: 20 }} />
+              <motion.circle cx="50" cy="50" r="42" stroke={pct === 1 ? "#22c55e" : "#4f8b2c"} strokeWidth="8" fill="none" strokeLinecap="round" animate={{ pathLength: pct }} initial={{ pathLength: 0 }} transition={{ type: "spring", stiffness: 120, damping: 20 }} />
             </svg>
             <div className="absolute inset-0 grid place-items-center text-center">
               <span className="font-heading text-3xl font-extrabold">{done.size}/{total}</span>

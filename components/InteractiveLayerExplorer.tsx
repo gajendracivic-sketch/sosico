@@ -98,7 +98,7 @@ function Slab({ layer, index, yTop, h, active, dimmed, fill, surface, onSelect, 
         <motion.polygon
           points={pts([A, B, C, D])}
           fill="none"
-          stroke="#d94e34"
+          stroke="#4f8b2c"
           strokeWidth={2.5}
           initial={{ opacity: 0 }}
           animate={{ opacity: [0.4, 1, 0.4] }}
@@ -107,7 +107,7 @@ function Slab({ layer, index, yTop, h, active, dimmed, fill, surface, onSelect, 
         />
       )}
       {/* index tick on the left */}
-      <text x={D[0] - 14} y={D[1] + h / 2 + 4} textAnchor="end" fontFamily="var(--font-jetbrains)" fontSize="10" fill={active ? "#d94e34" : "#94a3b8"}>
+      <text x={D[0] - 14} y={D[1] + h / 2 + 4} textAnchor="end" fontFamily="var(--font-jetbrains)" fontSize="10" fill={active ? "#4f8b2c" : "#94a3b8"}>
         {index === 0 ? "BASE" : String(index).padStart(2, "0")}
       </text>
     </motion.g>
@@ -249,11 +249,11 @@ export default function InteractiveLayerExplorer({ compact = false, initialSyste
                   const bx = Math.min(VB_W - 8, ax + 18);
                   return (
                     <>
-                      <circle cx={ax} cy={ay} r={4} fill="#d94e34" />
-                      <motion.circle cx={ax} cy={ay} r={4} fill="none" stroke="#d94e34" initial={{ r: 4, opacity: 1 }} animate={{ r: 16, opacity: 0 }} transition={{ duration: 1.3, repeat: Infinity }} />
-                      <line x1={ax} y1={ay} x2={bx} y2={ay - 34} stroke="#d94e34" strokeWidth={1.2} />
+                      <circle cx={ax} cy={ay} r={4} fill="#4f8b2c" />
+                      <motion.circle cx={ax} cy={ay} r={4} fill="none" stroke="#4f8b2c" initial={{ r: 4, opacity: 1 }} animate={{ r: 16, opacity: 0 }} transition={{ duration: 1.3, repeat: Infinity }} />
+                      <line x1={ax} y1={ay} x2={bx} y2={ay - 34} stroke="#4f8b2c" strokeWidth={1.2} />
                       <g transform={`translate(${Math.min(bx - 150, VB_W - 160)} ${ay - 62})`}>
-                        <rect width="150" height="26" rx="13" fill="#d94e34" />
+                        <rect width="150" height="26" rx="13" fill="#4f8b2c" />
                         <text x="75" y="17" textAnchor="middle" fontFamily="var(--font-jetbrains)" fontSize="11" fontWeight="600" fill="#fff">
                           {active.thickness.length > 18 ? active.thickness.slice(0, 18) : active.thickness}
                         </text>

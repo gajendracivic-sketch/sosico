@@ -2,7 +2,7 @@ import type { Product } from "@/lib/products";
 
 /** Vector studio render of SOSICO packaging: HDPE drum, PU kit, woven bag or roll. */
 export default function DrumRender({ product, className = "" }: { product: Product; className?: string }) {
-  const accent = product.division === "A" ? "#1c3d8f" : product.division === "B" ? "#d94e34" : "#0b132b";
+  const accent = product.division === "A" ? "#1c3d8f" : product.division === "B" ? "#4f8b2c" : "#0b132b";
   const id = product.slug;
   if (product.packType === "bag") {
     return (
@@ -24,7 +24,7 @@ export default function DrumRender({ product, className = "" }: { product: Produ
         <text x="80" y="82" textAnchor="middle" fill="#fff" fontSize="9" fontWeight="800" fontFamily="var(--font-jakarta)">SOSICO INDIA</text>
         <text x="80" y="100" textAnchor="middle" fill="#fff" fontSize={product.name.length > 16 ? 8.5 : 10} fontWeight="700" fontFamily="var(--font-jakarta)">{product.name.replace("™", "")}</text>
         <text x="80" y="116" textAnchor="middle" fill="#fff" opacity="0.8" fontSize="7" fontFamily="var(--font-jetbrains)">{product.sku} · NET 25 kg</text>
-        <rect x="34" y="126" width="92" height="10" fill="#d94e34" />
+        <rect x="34" y="126" width="92" height="10" fill="#4f8b2c" />
         <text x="80" y="156" textAnchor="middle" fill="#64748b" fontSize="6.5" fontFamily="var(--font-jetbrains)">MADE IN JAIPUR · INDIA</text>
       </svg>
     );
@@ -65,7 +65,7 @@ export default function DrumRender({ product, className = "" }: { product: Produ
       <text x="90" y="93" textAnchor="middle" fill="#fff" fontSize="8.5" fontWeight="800" fontFamily="var(--font-jakarta)" letterSpacing="1">SOSICO INDIA</text>
       <text x="90" y="110" textAnchor="middle" fill="#fff" fontSize={product.name.length > 20 ? 7.2 : product.name.length > 16 ? 8.2 : 10} fontWeight="700" fontFamily="var(--font-jakarta)">{product.name.replace("™", "")}</text>
       <text x="90" y="125" textAnchor="middle" fill="#fff" opacity="0.8" fontSize="6.5" fontFamily="var(--font-jetbrains)">{product.sku}{isKit ? " · PART A" : ""}</text>
-      <rect x="40" y="132" width="100" height="6" fill={product.division === "B" ? "#0b132b" : "#d94e34"} />
+      <rect x="40" y="132" width="100" height="6" fill={product.division === "B" ? "#0b132b" : "#4f8b2c"} />
     </svg>
   );
 }

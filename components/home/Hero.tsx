@@ -5,6 +5,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { useRef } from "react";
 import { systems } from "@/lib/systems";
+import Photo from "@/components/ui/Photo";
 
 const draw = (delay: number, duration = 1.6) => ({
   initial: { pathLength: 0, opacity: 0 },
@@ -24,7 +25,7 @@ function CourtGeometry() {
         </linearGradient>
       </defs>
       {/* Athletic track lanes */}
-      <g stroke="#d94e34" strokeOpacity="0.35" fill="none" strokeWidth="1.2">
+      <g stroke="#4f8b2c" strokeOpacity="0.35" fill="none" strokeWidth="1.2">
         {[0, 1, 2, 3, 4, 5].map((i) => (
           <motion.path
             key={i}
@@ -42,13 +43,13 @@ function CourtGeometry() {
           <motion.line x1="68.5" y1="270" x2="479.5" y2="270" {...draw(0.9)} />
           <motion.line x1="68.5" y1="918" x2="479.5" y2="918" {...draw(1.0)} />
           <motion.line x1="274" y1="270" x2="274" y2="918" {...draw(1.1)} />
-          <motion.line x1="-30" y1="594" x2="578" y2="594" stroke="#d94e34" strokeOpacity="0.9" strokeWidth="2.4" {...draw(1.3, 1)} />
+          <motion.line x1="-30" y1="594" x2="578" y2="594" stroke="#4f8b2c" strokeOpacity="0.9" strokeWidth="2.4" {...draw(1.3, 1)} />
         </g>
       </g>
       {/* Dimension callouts */}
       <motion.g initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 2.2, duration: 1 }} fontFamily="var(--font-jetbrains)" fontSize="11" fill="#94a3b8">
         <text x="760" y="96">23.77 m × 10.97 m · ITF</text>
-        <line x1="740" y1="100" x2="752" y2="100" stroke="#d94e34" />
+        <line x1="740" y1="100" x2="752" y2="100" stroke="#4f8b2c" />
         <text x="1010" y="720">SLOPE 1:100</text>
       </motion.g>
       {/* Scanning line */}
@@ -109,9 +110,12 @@ export default function Hero() {
 
   return (
     <section ref={ref} className="relative min-h-[100svh] overflow-hidden bg-navy text-white">
+      <Photo name="hero" priority className="absolute inset-0" imgClassName="opacity-50" />
+      <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/85 to-navy/40" />
+      <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-navy to-transparent" />
       <div className="tech-grid-dark absolute inset-0" />
       <CourtGeometry />
-      <div className="absolute -left-40 top-1/3 h-[520px] w-[520px] rounded-full bg-court/40 blur-[140px]" />
+      <div className="absolute -left-40 top-1/3 h-[520px] w-[520px] rounded-full bg-court/30 blur-[140px]" />
 
       <motion.div style={{ y, opacity: fade }} className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 pb-20 pt-36 sm:px-8 lg:min-h-[100svh] lg:grid-cols-[1.15fr_1fr] lg:pt-24">
         <div>
@@ -148,7 +152,7 @@ export default function Hero() {
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5 }} className="mt-10 flex flex-wrap gap-3">
             <Link href="/about#inquiry" className="group flex items-center gap-2 rounded-full bg-terra px-7 py-3.5 font-semibold shadow-xl shadow-terra/30 transition hover:bg-terra-dark">
-              Request Export Quotation <ArrowUpRight size={18} className="transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              Request a Quotation <ArrowUpRight size={18} className="transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>
             <Link href="/systems" className="group flex items-center gap-2 rounded-full border border-white/25 px-7 py-3.5 font-semibold backdrop-blur transition hover:bg-white/10">
               Explore Layer Systems <ArrowRight size={18} className="transition group-hover:translate-x-1" />

@@ -43,10 +43,13 @@ export default function InquiryForm() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    const slug = new URLSearchParams(window.location.search).get("product");
-    // Prefill from ?product= deep links (only readable after hydration).
+    const q = new URLSearchParams(window.location.search);
+    const slug = q.get("product");
+    const message = q.get("message")?.slice(0, 600);
+    // Prefill from ?product= / ?message= deep links (only readable after hydration).
     // eslint-disable-next-line react-hooks/set-state-in-effect
     if (slug && products.some((p) => p.slug === slug)) setF((x) => ({ ...x, products: [slug] }));
+    if (message) setF((x) => ({ ...x, message }));
   }, []);
 
   const set = <K extends keyof Form>(k: K, v: Form[K]) => setF((x) => ({ ...x, [k]: v }));

@@ -3,14 +3,16 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
-import { ChevronDown, Menu, X, ArrowUpRight, Layers, FlaskConical, Calculator, FileText } from "lucide-react";
+import { ChevronDown, Menu, X, ArrowUpRight, Layers, FlaskConical, Calculator, FileText, Palette } from "lucide-react";
+import Photo from "./ui/Photo";
+import { sports } from "@/lib/sports";
 import { useEffect, useState } from "react";
 import Logo from "./Logo";
 import { nav } from "@/lib/company";
 import { productsByDivision } from "@/lib/products";
 import { systems } from "@/lib/systems";
 
-type MenuKey = "products" | "systems" | "engineering" | null;
+type MenuKey = "sports" | "products" | "systems" | "engineering" | null;
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -50,7 +52,10 @@ export default function Navbar() {
             <Logo dark={solid} />
           </Link>
 
-          <div className="hidden items-center gap-1 lg:flex">
+          <div className="hidden items-center gap-0.5 lg:flex">
+            <button className={linkCls} onMouseEnter={() => setOpen("sports")} onClick={() => setOpen(open === "sports" ? null : "sports")} aria-expanded={open === "sports"}>
+              Sports <ChevronDown size={15} className={`transition-transform ${open === "sports" ? "rotate-180" : ""}`} />
+            </button>
             <button className={linkCls} onMouseEnter={() => setOpen("products")} onClick={() => setOpen(open === "products" ? null : "products")} aria-expanded={open === "products"}>
               Products <ChevronDown size={15} className={`transition-transform ${open === "products" ? "rotate-180" : ""}`} />
             </button>
@@ -58,10 +63,13 @@ export default function Navbar() {
               Layer Systems <ChevronDown size={15} className={`transition-transform ${open === "systems" ? "rotate-180" : ""}`} />
             </button>
             <button className={linkCls} onMouseEnter={() => setOpen("engineering")} onClick={() => setOpen(open === "engineering" ? null : "engineering")} aria-expanded={open === "engineering"}>
-              Engineering Center <ChevronDown size={15} className={`transition-transform ${open === "engineering" ? "rotate-180" : ""}`} />
+              Engineering <ChevronDown size={15} className={`transition-transform ${open === "engineering" ? "rotate-180" : ""}`} />
             </button>
+            <Link href="/visualiser" className={linkCls} onMouseEnter={() => setOpen(null)}>
+              Colour Visualiser
+            </Link>
             <Link href="/about" className={linkCls} onMouseEnter={() => setOpen(null)}>
-              About & Exports
+              About
             </Link>
           </div>
 
@@ -70,7 +78,7 @@ export default function Navbar() {
               href="/about#inquiry"
               className="hidden items-center gap-1.5 rounded-full bg-terra px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-terra/25 transition hover:bg-terra-dark sm:flex"
             >
-              Export Inquiry <ArrowUpRight size={16} />
+              Get a Quote <ArrowUpRight size={16} />
             </Link>
             <button
               className={`rounded-full p-2 lg:hidden ${solid ? "text-carbon" : "text-white"}`}
@@ -93,6 +101,7 @@ export default function Navbar() {
               className="hidden border-t border-line lg:block"
             >
               <div className="mx-auto max-w-7xl px-8 py-8">
+                {open === "sports" && <SportsMenu />}
                 {open === "products" && <ProductsMenu />}
                 {open === "systems" && <SystemsMenu />}
                 {open === "engineering" && <EngineeringMenu />}
@@ -111,6 +120,14 @@ export default function Navbar() {
             className="overflow-hidden border-b border-line bg-white lg:hidden"
           >
             <div className="max-h-[calc(100vh-72px)] space-y-6 overflow-y-auto px-5 py-6">
+              <div>
+                <Link href="/sports" className="font-heading text-lg font-bold text-navy">Surfaces by sport</Link>
+                <div className="mt-2 grid grid-cols-2 gap-x-3 gap-y-1">
+                  {sports.map((s) => (
+                    <Link key={s.slug} href={`/sports/${s.slug}`} className="py-1 text-sm text-slate-600">{s.short}</Link>
+                  ))}
+                </div>
+              </div>
               {nav.divisions.map((d) => (
                 <div key={d.code}>
                   <Link href={d.href} className="font-heading text-lg font-bold text-navy">
@@ -127,18 +144,42 @@ export default function Navbar() {
                 </div>
               ))}
               <div className="grid gap-1 border-t border-line pt-5 font-medium">
+                <Link href="/visualiser" className="flex items-center gap-2 py-2"><Palette size={16} className="text-terra" /> Court Colour Visualiser</Link>
                 <Link href="/systems" className="py-2">Interactive Layer Systems</Link>
                 <Link href="/engineering" className="py-2">Engineering & Tender Center</Link>
                 <Link href="/about" className="py-2">About & Global Exports</Link>
               </div>
               <Link href="/about#inquiry" className="flex items-center justify-center gap-2 rounded-full bg-terra py-3 font-semibold text-white">
-                Export Inquiry <ArrowUpRight size={16} />
+                Get a Quote <ArrowUpRight size={16} />
               </Link>
             </div>
           </motion.div>
         )}
       </AnimatePresence>
     </header>
+  );
+}
+
+function SportsMenu() {
+  return (
+    <div className="grid grid-cols-[1fr_260px] gap-8">
+      <div className="grid grid-cols-3 gap-4">
+        {sports.map((s) => (
+          <Link key={s.slug} href={`/sports/${s.slug}`} className="group flex items-center gap-4 rounded-2xl p-2 transition hover:bg-slate-50">
+            <Photo name={s.photo} className="h-16 w-20 shrink-0 rounded-xl" sizes="80px" imgClassName="transition duration-500 group-hover:scale-110" />
+            <span>
+              <span className="block font-heading font-bold text-navy">{s.short}</span>
+              <span className="mt-0.5 block text-xs leading-snug text-slate-500">{s.tagline}</span>
+            </span>
+          </Link>
+        ))}
+      </div>
+      <Link href="/visualiser" className="group relative flex flex-col justify-end overflow-hidden rounded-2xl bg-navy p-5 text-white">
+        <Photo name="texture" className="absolute inset-0" sizes="260px" imgClassName="opacity-50 transition duration-500 group-hover:scale-105" />
+        <span className="relative flex items-center gap-2 font-heading font-bold"><Palette size={18} className="text-leaf" /> Court Colour Visualiser</span>
+        <span className="relative mt-1 text-xs text-slate-200">Design your court in SOSICO colours</span>
+      </Link>
+    </div>
   );
 }
 

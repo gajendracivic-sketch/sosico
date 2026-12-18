@@ -627,7 +627,7 @@ export const divisionMeta: Record<
     kicker: "Division B",
     intro:
       "Seven MDI- and aliphatic-based PU systems for World Athletics tracks, FIBA / BWF indoor floors and in-situ rubber surfacing.",
-    accent: "#d94e34",
+    accent: "#4f8b2c",
     href: "/products/polyurethane-systems",
   },
   C: {
