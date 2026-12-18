@@ -66,7 +66,10 @@ export default function Navbar() {
               Engineering <ChevronDown size={15} className={`transition-transform ${open === "engineering" ? "rotate-180" : ""}`} />
             </button>
             <Link href="/visualiser" className={linkCls} onMouseEnter={() => setOpen(null)}>
-              Colour Visualiser
+              Visualiser
+            </Link>
+            <Link href="/innovation" className={linkCls} onMouseEnter={() => setOpen(null)}>
+              Innovation
             </Link>
             <Link href="/about" className={linkCls} onMouseEnter={() => setOpen(null)}>
               About
@@ -145,6 +148,7 @@ export default function Navbar() {
               ))}
               <div className="grid gap-1 border-t border-line pt-5 font-medium">
                 <Link href="/visualiser" className="flex items-center gap-2 py-2"><Palette size={16} className="text-terra" /> Court Colour Visualiser</Link>
+                <Link href="/innovation" className="py-2">Innovation Lab & Court Health Check</Link>
                 <Link href="/systems" className="py-2">Interactive Layer Systems</Link>
                 <Link href="/engineering" className="py-2">Engineering & Tender Center</Link>
                 <Link href="/about" className="py-2">About & Global Exports</Link>

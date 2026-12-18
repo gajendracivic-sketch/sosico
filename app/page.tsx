@@ -12,6 +12,7 @@ import SportsGrid from "@/components/sports/SportsGrid";
 import FactoryToFinish from "@/components/home/FactoryToFinish";
 import AudiencePaths from "@/components/home/AudiencePaths";
 import ContactBand from "@/components/home/ContactBand";
+import PipelineGrid from "@/components/innovation/PipelineGrid";
 import CourtVisualiser from "@/components/visualiser/CourtVisualiser";
 
 export default function Home() {
@@ -74,6 +75,26 @@ export default function Home() {
       </section>
 
       <FactoryToFinish />
+
+      <section className="bg-offwhite py-24 sm:py-32">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <SectionHeading
+              eyebrow="SOSICO Innovation Lab"
+              title="Building the sports surfaces India still imports."
+              intro="Cool-roof court coatings, castor-oil bio-binders, recycled-rubber cushion coats and more — new materials engineered for Indian heat and monsoon, made with local raw materials."
+            />
+            <Reveal>
+              <Link href="/innovation" className="group flex items-center gap-1.5 font-semibold text-court">
+                Full R&D pipeline <ArrowUpRight size={18} className="transition group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </Link>
+            </Reveal>
+          </div>
+          <div className="mt-12">
+            <PipelineGrid limit={4} />
+          </div>
+        </div>
+      </section>
 
       <section className="relative overflow-hidden bg-navy py-24 sm:py-28">
         <div className="tech-grid-dark absolute inset-0" />

@@ -62,6 +62,8 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm">
               <li><Link href="/sports" className="hover:text-white">Surfaces by Sport</Link></li>
               <li><Link href="/visualiser" className="hover:text-white">Court Colour Visualiser</Link></li>
+              <li><Link href="/innovation" className="hover:text-white">Innovation Lab</Link></li>
+              <li><Link href="/innovation#health-check" className="hover:text-white">Court Health Check</Link></li>
               <li><Link href="/engineering" className="hover:text-white">Engineering & Tender Center</Link></li>
               <li><Link href="/engineering#library" className="hover:text-white">TDS / MSDS Library</Link></li>
               <li><Link href="/about" className="hover:text-white">Manufacturing & QC Lab</Link></li>
