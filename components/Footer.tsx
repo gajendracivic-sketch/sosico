@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, MapPin, Globe2, Phone, MessageCircle } from "lucide-react";
+import { Mail, MapPin, Globe2, Phone, MessageCircle, Building2 } from "lucide-react";
 import Logo from "./Logo";
 import { company, nav } from "@/lib/company";
 import { systems } from "@/lib/systems";
@@ -19,6 +19,15 @@ export default function Footer() {
                 <span>
                   <span className="block text-xs uppercase tracking-wider text-slate-400">Factory</span>
                   {company.addressLines.map((l) => (
+                    <span key={l} className="block">{l}</span>
+                  ))}
+                </span>
+              </p>
+              <p className="flex items-start gap-2.5">
+                <Building2 size={16} className="mt-0.5 shrink-0 text-terra" />
+                <span>
+                  <span className="block text-xs uppercase tracking-wider text-slate-400">Registered Office</span>
+                  {company.registeredAddressLines.map((l) => (
                     <span key={l} className="block">{l}</span>
                   ))}
                 </span>

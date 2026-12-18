@@ -13,6 +13,8 @@ export const company = {
   country: "India",
   /** Factory address */
   addressLines: ["H-182, SKS Industrial Area, RIICO", "Reengus, District Sikar", "Rajasthan 332404, India"],
+  /** Registered office */
+  registeredAddressLines: ["13-B, Kalyan Vihar, Maharana Pratap Marg", "Vaishali Nagar, Jaipur", "Rajasthan 302034, India"],
   email: "info@sosicoindia.com",
   phone: "+91-9001019001",
   phoneHref: "tel:+919001019001",

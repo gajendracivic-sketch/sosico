@@ -116,6 +116,12 @@ export default function AboutPage() {
                   <span key={l} className="block">{l}</span>
                 ))}
               </address>
+              <p className="pt-2 font-mono text-slate-500">Registered office</p>
+              <address className="not-italic text-slate-600">
+                {company.registeredAddressLines.map((l) => (
+                  <span key={l} className="block">{l}</span>
+                ))}
+              </address>
             </div>
           </div>
           <InquiryForm />
