@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: "%s | SOSICO INDIA",
   },
   description:
-    "Jaipur-based manufacturer and exporter of 100 % acrylic court coatings, polyurethane track and indoor systems, SBR / EPDM rubber granules and shock pads, engineered to ITF, World Athletics, FIBA and BWF performance criteria.",
+    "Rajasthan-based manufacturer and exporter of 100 % acrylic court coatings, polyurethane track and indoor systems, SBR / EPDM rubber granules and shock pads, engineered to ITF, World Athletics, FIBA and BWF performance criteria.",
   keywords: [
     "acrylic tennis court coating manufacturer India",
     "synthetic running track PU binder",
@@ -25,6 +25,7 @@ export const metadata: Metadata = {
     "pickleball court paint",
     "indoor PU sports flooring",
     "World Athletics track system",
+    "Rajasthan sports flooring chemicals",
     "Jaipur sports flooring chemicals",
   ],
   openGraph: {

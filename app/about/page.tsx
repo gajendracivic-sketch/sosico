@@ -11,7 +11,7 @@ import { company } from "@/lib/company";
 export const metadata: Metadata = {
   title: "About & Global Exports",
   description:
-    "SOSICO INDIA PVT. LTD., Jaipur: manufacturing, in-house QC laboratory, OEM / private-label drum supply and export inquiries for sports surface chemicals and rubber granules.",
+    "SOSICO INDIA PVT. LTD., Reengus (Sikar), Rajasthan: manufacturing, in-house QC laboratory, OEM / private-label drum supply and export inquiries for sports surface chemicals and rubber granules.",
 };
 
 const process = [
@@ -33,7 +33,7 @@ export default function AboutPage() {
     <>
       <PageHero
         eyebrow="About & Global Exports"
-        title="Made in Jaipur. Specified around the world."
+        title="Made in Rajasthan. Specified around the world."
         intro={`${company.legalName} formulates and manufactures the complete chemistry of a sports surface — acrylic coatings, polyurethane binders and resins, and synthetic rubber — with batch-level QC and export-ready packaging.`}
       />
 
@@ -85,7 +85,7 @@ export default function AboutPage() {
             {[
               ["20′ FCL — acrylics", "80 × 200 L drums · 20 pallets"],
               ["20′ FCL — granules", "≈ 18 – 20 t in 25 kg bags / jumbo bags"],
-              ["Incoterms", "EXW Jaipur · FOB Mundra · CIF destination"],
+              ["Incoterms", "EXW Reengus (Sikar) · FOB Mundra · CIF destination"],
             ].map(([k, v]) => (
               <div key={k} className="bg-navy p-5">
                 <p className="text-[11px] uppercase tracking-wider text-slate-400">{k}</p>
@@ -104,7 +104,18 @@ export default function AboutPage() {
             <div className="mt-8 space-y-3 text-sm">
               <p className="font-mono text-slate-500">Export desk</p>
               <a href={`mailto:${company.email}`} className="block font-heading text-xl font-bold text-court">{company.email}</a>
-              <p className="text-slate-600">{company.city}, {company.state}, {company.country}</p>
+              <p className="text-slate-600">
+                Phone: <a href={company.phoneHref} className="font-semibold text-navy hover:text-court">{company.phone}</a>
+              </p>
+              <p className="text-slate-600">
+                WhatsApp: <a href={company.whatsappHref} target="_blank" rel="noopener noreferrer" className="font-semibold text-navy hover:text-court">{company.whatsapp}</a>
+              </p>
+              <p className="pt-2 font-mono text-slate-500">Factory</p>
+              <address className="not-italic text-slate-600">
+                {company.addressLines.map((l) => (
+                  <span key={l} className="block">{l}</span>
+                ))}
+              </address>
             </div>
           </div>
           <InquiryForm />

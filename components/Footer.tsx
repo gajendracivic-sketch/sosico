@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, MapPin, Globe2 } from "lucide-react";
+import { Mail, MapPin, Globe2, Phone, MessageCircle } from "lucide-react";
 import Logo from "./Logo";
 import { company, nav } from "@/lib/company";
 import { systems } from "@/lib/systems";
@@ -14,8 +14,18 @@ export default function Footer() {
             <Logo />
             <p className="mt-5 max-w-sm text-sm leading-relaxed">{company.tagline} Manufacturer of acrylic court coatings, polyurethane track and indoor systems, and synthetic rubber granules.</p>
             <div className="mt-6 space-y-2.5 text-sm">
-              <p className="flex items-center gap-2.5"><MapPin size={16} className="text-terra" /> {company.city}, {company.state}, {company.country}</p>
+              <p className="flex items-start gap-2.5">
+                <MapPin size={16} className="mt-0.5 shrink-0 text-terra" />
+                <span>
+                  <span className="block text-xs uppercase tracking-wider text-slate-400">Factory</span>
+                  {company.addressLines.map((l) => (
+                    <span key={l} className="block">{l}</span>
+                  ))}
+                </span>
+              </p>
               <a href={`mailto:${company.email}`} className="flex items-center gap-2.5 hover:text-white"><Mail size={16} className="text-terra" /> {company.email}</a>
+              <a href={company.phoneHref} className="flex items-center gap-2.5 hover:text-white"><Phone size={16} className="text-terra" /> {company.phone}</a>
+              <a href={company.whatsappHref} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 hover:text-white"><MessageCircle size={16} className="text-terra" /> WhatsApp {company.whatsapp}</a>
               <p className="flex items-start gap-2.5"><Globe2 size={16} className="mt-0.5 shrink-0 text-terra" /> Exporting to {company.exportRegions.join(" · ")}</p>
             </div>
           </div>
@@ -57,7 +67,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-8 flex flex-col justify-between gap-3 text-xs text-slate-400 sm:flex-row">
-          <p>© {company.legalName} · {company.city}, {company.state}, {company.country}. All rights reserved.</p>
+          <p>© {company.legalName} · {company.city}, {company.district}, {company.state}, {company.country}. All rights reserved.</p>
           <p className="font-mono">Technical values are typical laboratory results; refer to the current TDS before specification.</p>
         </div>
       </div>

@@ -40,7 +40,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="Three manufacturing divisions"
             title="One supplier from primer to the final line."
-            intro="Acrylic emulsions, polyurethane elastomers and synthetic rubber are produced and quality-controlled under one roof in Jaipur — so every layer in your specification is chemically compatible with the next."
+            intro="Acrylic emulsions, polyurethane elastomers and synthetic rubber are produced and quality-controlled under one roof at our Reengus (Sikar), Rajasthan factory — so every layer in your specification is chemically compatible with the next."
           />
           <div className="mt-14">
             <DivisionShowcase />

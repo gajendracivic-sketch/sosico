@@ -87,7 +87,9 @@ export default function InquiryForm() {
         <h3 className="mt-5 text-2xl font-bold text-navy">Inquiry received</h3>
         <p className="mx-auto mt-2 max-w-md text-slate-600">
           Thank you, {f.name.split(" ")[0]}. Our export desk will reply to {f.email} with pricing, TDS and logistics options. For urgent requirements write to{" "}
-          <a className="font-semibold text-court" href={`mailto:${company.email}`}>{company.email}</a>.
+          <a className="font-semibold text-court" href={`mailto:${company.email}`}>{company.email}</a>, call{" "}
+          <a className="font-semibold text-court" href={company.phoneHref}>{company.phone}</a> or WhatsApp{" "}
+          <a className="font-semibold text-court" href={company.whatsappHref} target="_blank" rel="noopener noreferrer">{company.whatsapp}</a>.
         </p>
         <button onClick={() => { setF(initial); setStep(0); setStatus("idle"); }} className="mt-6 rounded-full border border-line px-5 py-2 text-sm font-semibold text-navy">
           Send another inquiry

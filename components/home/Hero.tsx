@@ -116,7 +116,7 @@ export default function Hero() {
       <motion.div style={{ y, opacity: fade }} className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 pb-20 pt-36 sm:px-8 lg:min-h-[100svh] lg:grid-cols-[1.15fr_1fr] lg:pt-24">
         <div>
           <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="eyebrow flex items-center gap-3 text-terra">
-            <span className="h-px w-10 bg-terra" /> Jaipur · India · Global Exports
+            <span className="h-px w-10 bg-terra" /> Rajasthan · India · Global Exports
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
