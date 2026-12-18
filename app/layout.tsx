@@ -3,6 +3,8 @@ import { Plus_Jakarta_Sans, Inter, JetBrains_Mono } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { company } from "@/lib/company";
+import JsonLd from "@/components/seo/JsonLd";
+import { factoryLd, organizationLd, websiteLd } from "@/lib/seo";
 import "./globals.css";
 
 const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin"], weight: ["400", "500", "600", "700", "800"] });
@@ -12,27 +14,57 @@ const jetbrains = JetBrains_Mono({ variable: "--font-jetbrains", subsets: ["lati
 export const metadata: Metadata = {
   metadataBase: new URL(company.website),
   title: {
-    default: "SOSICO INDIA PVT. LTD. — Sports Flooring Chemicals, PU Systems & Rubber Granules",
-    template: "%s | SOSICO INDIA",
+    default: "Sports Flooring Manufacturer in India & Dubai | SOSICO",
+    template: "%s | SOSICO Sports Flooring",
   },
   description:
-    "Rajasthan-based manufacturer and exporter of 100 % acrylic court coatings, polyurethane track and indoor systems, SBR / EPDM rubber granules and shock pads, engineered to ITF, World Athletics, FIBA and BWF performance criteria.",
+    "SOSICO is a sports flooring manufacturer and supplier in India serving India and Dubai / UAE: acrylic pickleball, tennis and basketball court coatings, PU synthetic running tracks, indoor PU sports floors, EPDM / SBR rubber flooring and playground surfacing. Factory in Rajasthan.",
+  applicationName: "SOSICO Sports Flooring",
   keywords: [
-    "acrylic tennis court coating manufacturer India",
-    "synthetic running track PU binder",
-    "EPDM granules exporter",
+    "sports flooring manufacturer",
+    "sports flooring manufacturer in India",
+    "sports flooring company Dubai",
+    "sports flooring supplier UAE",
+    "pickleball court manufacturer",
+    "pickleball court construction India",
+    "pickleball court Dubai",
+    "tennis court flooring",
+    "tennis court construction India",
+    "acrylic tennis court coating",
+    "basketball court flooring",
+    "outdoor basketball court construction",
+    "synthetic running track manufacturer",
+    "PU running track India",
+    "athletic track Dubai",
+    "indoor sports flooring",
+    "badminton court flooring",
+    "EPDM rubber flooring",
+    "EPDM granules supplier",
     "SBR rubber granules India",
-    "pickleball court paint",
-    "indoor PU sports flooring",
-    "World Athletics track system",
-    "Rajasthan sports flooring chemicals",
-    "Jaipur sports flooring chemicals",
+    "playground rubber flooring",
+    "sports court contractor",
+    "sports flooring Jaipur",
+    "sports flooring Rajasthan",
   ],
+  alternates: { canonical: "/" },
+  category: "Sports flooring",
+  creator: company.legalName,
+  publisher: company.legalName,
   openGraph: {
     type: "website",
-    siteName: company.legalName,
+    url: "/",
+    siteName: "SOSICO Sports Flooring",
     locale: "en_IN",
+    alternateLocale: ["en_AE"],
   },
+  twitter: { card: "summary_large_image" },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 } },
+  verification: {
+    // Set these in the hosting environment after adding the site to Google Search Console / Bing Webmaster Tools.
+    google: process.env.GOOGLE_SITE_VERIFICATION,
+    other: process.env.BING_SITE_VERIFICATION ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION } : undefined,
+  },
+  other: { "geo.region": "IN-RJ", "geo.placename": "Jaipur" },
 };
 
 export const viewport: Viewport = {
@@ -43,6 +75,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${jakarta.variable} ${inter.variable} ${jetbrains.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col">
+        <JsonLd data={[organizationLd, websiteLd, factoryLd]} />
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />

@@ -61,6 +61,8 @@ export default function Footer() {
             <p className="eyebrow text-white">Company</p>
             <ul className="mt-4 space-y-2.5 text-sm">
               <li><Link href="/sports" className="hover:text-white">Surfaces by Sport</Link></li>
+              <li><Link href="/sports-flooring-india" className="hover:text-white">Sports Flooring in India</Link></li>
+              <li><Link href="/sports-flooring-dubai" className="hover:text-white">Sports Flooring in Dubai & UAE</Link></li>
               <li><Link href="/visualiser" className="hover:text-white">Court Colour Visualiser</Link></li>
               <li><Link href="/innovation" className="hover:text-white">Innovation Lab</Link></li>
               <li><Link href="/innovation#health-check" className="hover:text-white">Court Health Check</Link></li>

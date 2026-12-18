@@ -120,7 +120,7 @@ export default function Hero() {
       <motion.div style={{ y, opacity: fade }} className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 pb-20 pt-36 sm:px-8 lg:min-h-[100svh] lg:grid-cols-[1.15fr_1fr] lg:pt-24">
         <div>
           <motion.p initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} className="eyebrow flex items-center gap-3 text-terra">
-            <span className="h-px w-10 bg-terra" /> Rajasthan · India · Global Exports
+            <span className="h-px w-10 bg-terra" /> Sports flooring manufacturer · India · Dubai
           </motion.p>
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
@@ -128,7 +128,7 @@ export default function Hero() {
             transition={{ duration: 0.9, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
             className="mt-6 text-[2.6rem] font-extrabold leading-[1.02] sm:text-6xl lg:text-[4.4rem]"
           >
-            Surface chemistry,
+            Sports flooring,
             <br />
             engineered to the
             <span className="relative ml-3 inline-block text-terra">
@@ -147,8 +147,8 @@ export default function Hero() {
             transition={{ delay: 0.35, duration: 0.8 }}
             className="mt-7 max-w-xl text-lg leading-relaxed text-slate-300"
           >
-            SOSICO INDIA PVT. LTD. manufactures 100 % acrylic court systems, polyurethane track and indoor binders, and
-            graded SBR / EPDM rubber — specified to ITF, World Athletics, FIBA and BWF performance criteria.
+            SOSICO manufactures pickleball, tennis and basketball court systems, synthetic running tracks, indoor PU
+            floors and EPDM rubber flooring in Rajasthan — supplied across India, Dubai and the UAE.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5 }} className="mt-10 flex flex-wrap gap-3">
             <Link href="/about#inquiry" className="group flex items-center gap-2 rounded-full bg-terra px-7 py-3.5 font-semibold shadow-xl shadow-terra/30 transition hover:bg-terra-dark">

@@ -7,9 +7,10 @@ import DocumentLibrary from "@/components/engineering/DocumentLibrary";
 import Reveal from "@/components/ui/Reveal";
 
 export const metadata: Metadata = {
-  title: "Engineering & Tender Center",
+  title: "Sports Flooring Specifications, BOQ & Data Sheets",
   description:
-    "Tender BOQ and specification builder, substrate inspection checklist, technical data sheets and AutoCAD DXF cross-sections for SOSICO sports surface systems.",
+    "Free tender BOQ and specification builder, substrate inspection checklist, technical data sheets and DXF cross-sections for tennis, pickleball, basketball courts, running tracks and indoor sports floors.",
+  alternates: { canonical: "/engineering" },
 };
 
 export default function EngineeringPage() {

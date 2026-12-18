@@ -3,9 +3,10 @@ import PageHero from "@/components/ui/PageHero";
 import SportsGrid from "@/components/sports/SportsGrid";
 
 export const metadata: Metadata = {
-  title: "Surfaces by Sport",
+  title: "Sports Court & Track Flooring — Pickleball, Tennis, Basketball, Athletics",
   description:
-    "Acrylic, polyurethane and rubber surfacing systems for tennis, pickleball, basketball, athletics tracks, indoor halls and playgrounds — by SOSICO Sports Flooring.",
+    "Sports flooring systems by sport: pickleball, tennis and basketball courts, running tracks, indoor badminton / volleyball halls and EPDM playgrounds — manufactured in India, supplied in India and Dubai.",
+  alternates: { canonical: "/sports" },
 };
 
 export default function SportsPage() {

@@ -8,9 +8,10 @@ import Reveal from "@/components/ui/Reveal";
 import { systems } from "@/lib/systems";
 
 export const metadata: Metadata = {
-  title: "Systems & Layer Visualiser",
+  title: "Sports Court & Track Layer Systems — Acrylic, PU, Sandwich Track",
   description:
-    "Interactive exploded cross-sections of SOSICO's 8-layer cushioned acrylic, 5-layer pro acrylic, 13 mm World Athletics sandwich track and 7+2 mm indoor PU systems.",
+    "Interactive cross-sections of SOSICO's 8-layer cushioned acrylic tennis court, 5-layer pickleball / basketball court, 13 mm sandwich running track and 7+2 mm indoor PU sports floor.",
+  alternates: { canonical: "/systems" },
 };
 
 export default function SystemsPage() {

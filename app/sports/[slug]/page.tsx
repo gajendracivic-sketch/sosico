@@ -9,6 +9,10 @@ import SectionHeading from "@/components/ui/SectionHeading";
 import { sports, sportBySlug } from "@/lib/sports";
 import { systems } from "@/lib/systems";
 import { products, divisionMeta } from "@/lib/products";
+import { media } from "@/lib/media";
+import JsonLd from "@/components/seo/JsonLd";
+import FaqSection from "@/components/seo/FaqSection";
+import { breadcrumbLd, serviceLd } from "@/lib/seo";
 
 export function generateStaticParams() {
   return sports.map((s) => ({ slug: s.slug }));
@@ -18,7 +22,14 @@ export async function generateMetadata(props: PageProps<"/sports/[slug]">): Prom
   const { slug } = await props.params;
   const s = sportBySlug(slug);
   if (!s) return {};
-  return { title: `${s.name} — Surface Systems`, description: `${s.tagline} ${s.intro}` };
+  const path = `/sports/${s.slug}`;
+  return {
+    title: s.seoTitle,
+    description: s.seoDescription,
+    keywords: s.keywords,
+    alternates: { canonical: path },
+    openGraph: { title: s.seoTitle, description: s.seoDescription, url: path, images: [{ url: media[s.photo].src, alt: media[s.photo].alt }] },
+  };
 }
 
 export default async function SportPage(props: PageProps<"/sports/[slug]">) {
@@ -32,7 +43,13 @@ export default async function SportPage(props: PageProps<"/sports/[slug]">) {
 
   return (
     <>
-      <PageHero photo={s.photo} eyebrow={`Surfaces by sport · ${s.short}`} title={s.name} intro={s.intro}>
+      <JsonLd
+        data={[
+          breadcrumbLd([{ name: "Sports", path: "/sports" }, { name: s.name, path: `/sports/${s.slug}` }]),
+          serviceLd({ name: s.seoTitle, description: s.seoDescription, path: `/sports/${s.slug}`, serviceType: `${s.name} flooring supply` }),
+        ]}
+      />
+      <PageHero photo={s.photo} eyebrow={`${s.short} flooring manufacturer · India & Dubai`} title={s.name} intro={`${s.intro} Manufactured in Rajasthan and supplied across India, Dubai and the UAE.`}>
         <div className="flex flex-wrap gap-3">
           <Link href="/about#inquiry" className="flex items-center gap-2 rounded-full bg-terra px-6 py-3 font-semibold text-white shadow-xl shadow-terra/30 transition hover:bg-terra-dark">
             Get a {s.short.toLowerCase()} quotation <ArrowUpRight size={18} />
@@ -129,7 +146,9 @@ export default async function SportPage(props: PageProps<"/sports/[slug]">) {
         </div>
       </section>
 
-      <section className="bg-white py-20">
+      <FaqSection faqs={s.faqs} title={`${s.short} flooring — common questions`} />
+
+      <section className="border-t border-line bg-white py-20">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <p className="eyebrow text-court">Other sports</p>
           <div className="mt-5 flex flex-wrap gap-3">

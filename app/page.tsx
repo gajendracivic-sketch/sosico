@@ -13,6 +13,31 @@ import FactoryToFinish from "@/components/home/FactoryToFinish";
 import AudiencePaths from "@/components/home/AudiencePaths";
 import ContactBand from "@/components/home/ContactBand";
 import PipelineGrid from "@/components/innovation/PipelineGrid";
+import FaqSection from "@/components/seo/FaqSection";
+import { MapPin } from "lucide-react";
+
+const homeFaqs = [
+  {
+    q: "What does SOSICO manufacture?",
+    a: "SOSICO manufactures complete sports flooring systems: acrylic coatings for pickleball, tennis and basketball courts, polyurethane binders and resins for synthetic running tracks and indoor floors, and SBR / EPDM rubber granules and shock pads.",
+  },
+  {
+    q: "Where is SOSICO's factory?",
+    a: "The factory is at H-182, SKS Industrial Area, RIICO, Reengus, District Sikar, Rajasthan 332404. The registered office is in Vaishali Nagar, Jaipur.",
+  },
+  {
+    q: "Do you supply sports flooring in Dubai and the UAE?",
+    a: "Yes. Materials are shipped from India to Dubai, Abu Dhabi, Sharjah and the rest of the UAE. UAE customers can contact us on WhatsApp at +971-552901513.",
+  },
+  {
+    q: "Which surface is best for a pickleball or tennis court?",
+    a: "Outdoor pickleball and tennis courts are usually built with a multi-layer acrylic system on a concrete or asphalt base. A cushioned version adds rubber-filled layers for player comfort. Our sport pages explain each option.",
+  },
+  {
+    q: "How do I get a quotation?",
+    a: "Use the inquiry form, call +91-9001019001 or WhatsApp +971-552901513 with the sport, court size and location. We reply with the recommended system, quantities, pricing and delivery options.",
+  },
+];
 import CourtVisualiser from "@/components/visualiser/CourtVisualiser";
 
 export default function Home() {
@@ -159,6 +184,26 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <section className="border-t border-line bg-white py-16">
+        <div className="mx-auto grid max-w-7xl gap-5 px-5 sm:px-8 md:grid-cols-2">
+          {[
+            { href: "/sports-flooring-india", title: "Sports flooring in India", text: "Supplying contractors, schools, clubs and builders in every state from our Rajasthan factory." },
+            { href: "/sports-flooring-dubai", title: "Sports flooring in Dubai & UAE", text: "Court, track and indoor systems engineered for Gulf heat — shipped to Dubai, Abu Dhabi and Sharjah." },
+          ].map((m) => (
+            <Link key={m.href} href={m.href} className="group flex items-start gap-4 rounded-3xl border border-line bg-offwhite p-7 transition hover:border-court hover:bg-white hover:shadow-lg">
+              <MapPin className="mt-1 shrink-0 text-terra" />
+              <span>
+                <span className="block font-heading text-xl font-bold text-navy">{m.title}</span>
+                <span className="mt-1 block text-sm text-slate-600">{m.text}</span>
+                <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-court">Learn more <ArrowUpRight size={15} /></span>
+              </span>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <FaqSection faqs={homeFaqs} bg="bg-offwhite" title="Sports flooring — frequently asked questions" />
 
       <ContactBand />
     </>

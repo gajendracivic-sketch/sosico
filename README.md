@@ -40,3 +40,11 @@ Without it, inquiries are only written to the server log.
 
 Push to GitHub and import the repo in Vercel. Add `INQUIRY_WEBHOOK_URL` in Vercel → Project → Settings → Environment Variables,
 then connect your domain (e.g. sosicoindia.com — also set in `lib/company.ts` for the sitemap).
+
+## SEO
+
+- Page titles, descriptions, canonical URLs and keywords live next to each page (`metadata` / `generateMetadata`).
+- Structured data (schema.org JSON-LD): Organization, LocalBusiness (factory), WebSite on every page; Service, BreadcrumbList and FAQPage on sport and market pages; Product lists on catalogue pages (`lib/seo.ts`, `components/seo`).
+- Market pages: `/sports-flooring-india`, `/sports-flooring-dubai` (`lib/markets.ts`). Sport FAQs: `lib/sports.ts`.
+- Search Console / Bing verification: set `GOOGLE_SITE_VERIFICATION` and `BING_SITE_VERIFICATION` environment variables on the host.
+- After deploy: submit `https://sosicoindia.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools.

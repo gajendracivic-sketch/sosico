@@ -9,9 +9,10 @@ import InquiryForm from "@/components/about/InquiryForm";
 import { company } from "@/lib/company";
 
 export const metadata: Metadata = {
-  title: "About & Global Exports",
+  title: "About SOSICO — Sports Flooring Factory, QC Lab & Exports",
   description:
-    "SOSICO INDIA PVT. LTD., Reengus (Sikar), Rajasthan: manufacturing, in-house QC laboratory, OEM / private-label drum supply and export inquiries for sports surface chemicals and rubber granules.",
+    "SOSICO INDIA PVT. LTD. — sports flooring manufacturer with a factory in Reengus (Sikar) and registered office in Jaipur, Rajasthan. In-house QC lab, OEM / private-label supply and exports to Dubai, UAE, GCC and Africa.",
+  alternates: { canonical: "/about" },
 };
 
 const process = [

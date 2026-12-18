@@ -3,8 +3,10 @@ import PageHero from "@/components/ui/PageHero";
 import CourtVisualiser from "@/components/visualiser/CourtVisualiser";
 
 export const metadata: Metadata = {
-  title: "Court Colour Visualiser",
-  description: "Design your tennis, pickleball, basketball or badminton court in SOSICO acrylic and PU colours, download the layout and request a quotation.",
+  title: "Court Colour Visualiser — Design Pickleball, Tennis & Basketball Courts",
+  description:
+    "Free online court designer: colour your pickleball, tennis, basketball or badminton court in SOSICO shades, download the layout and get a quotation in India or Dubai.",
+  alternates: { canonical: "/visualiser" },
 };
 
 export default function VisualiserPage() {

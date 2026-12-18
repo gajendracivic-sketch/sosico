@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   title: "Innovation Lab — New Sports Surface Technologies for India",
   description:
     "SOSICO's R&D pipeline: Full-PUR competition track systems, cool-roof court coatings, castor-oil bio-based PU binders, recycled-rubber cushion coats, prefabricated track rolls and more — plus a free Court Health Check tool.",
+  alternates: { canonical: "/innovation" },
 };
 
 const tools = [
