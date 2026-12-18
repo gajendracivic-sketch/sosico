@@ -38,7 +38,7 @@ export const organizationLd = {
   ],
   knowsAbout: [
     "Sports flooring",
-    "Pickleball court construction",
+    "Pickleball court surfacing",
     "Tennis court surfacing",
     "Basketball court flooring",
     "Synthetic running track",

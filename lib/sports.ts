@@ -47,7 +47,7 @@ export const sports: Sport[] = [
     ],
     seoTitle: "Tennis Court Flooring & Acrylic Coating Manufacturer in India & Dubai",
     seoDescription: "Cushioned and hard acrylic tennis court systems made in India by SOSICO \u2014 ITF pace-rated colour coats, resurfacing and line paint for new and old tennis courts across India, Dubai and the UAE.",
-    keywords: ["tennis court flooring", "tennis court construction India", "tennis court resurfacing", "acrylic tennis court coating", "cushioned tennis court", "tennis court Dubai", "tennis court paint manufacturer"],
+    keywords: ["tennis court flooring", "tennis court material India", "tennis court resurfacing", "acrylic tennis court coating", "cushioned tennis court", "tennis court Dubai", "tennis court paint manufacturer"],
     faqs: [
       { q: "What is the best flooring for an outdoor tennis court?", a: "For most outdoor courts in India and the UAE, a multi-layer acrylic system on a cured concrete or asphalt base is preferred. It is UV-stable, drains well when built to a 1:100 slope, and can be tuned to an ITF pace category. Cushioned acrylic adds rubber-filled layers for player comfort." },
       { q: "How many layers does an acrylic tennis court have?", a: "A hard acrylic court typically uses a primer, resurfacer and two colour coats plus line paint. SOSICO's cushioned system uses eight layers: primer, resurfacer, three coarse and two fine cushion coats, and a textured colour coat." },
@@ -79,7 +79,7 @@ export const sports: Sport[] = [
     ],
     seoTitle: "Pickleball Court Flooring Manufacturer & Supplier in India & Dubai",
     seoDescription: "Build or convert pickleball courts with SOSICO acrylic surfacing \u2014 made in India, supplied across India, Dubai and the UAE. Court sizes, colours, line marking and complete material quantities.",
-    keywords: ["pickleball court", "pickleball court construction", "pickleball court flooring", "pickleball court India", "pickleball court Dubai", "pickleball court surface", "pickleball court paint", "pickleball court manufacturer"],
+    keywords: ["pickleball court", "pickleball court material", "pickleball court flooring", "pickleball court India", "pickleball court Dubai", "pickleball court surface", "pickleball court paint", "pickleball court manufacturer"],
     faqs: [
       { q: "What is the size of a pickleball court?", a: "The playing court is 13.41 \u00d7 6.10 m (44 \u00d7 20 ft). A total surfaced area of about 18.29 \u00d7 9.14 m (60 \u00d7 30 ft) is recommended to allow run-off around the court." },
       { q: "What surface is used for outdoor pickleball courts?", a: "Outdoor pickleball courts are usually built with a textured acrylic coating system over concrete or asphalt \u2014 the same family of surfaces used for hard tennis courts. It gives consistent ball bounce and good grip." },
@@ -111,7 +111,7 @@ export const sports: Sport[] = [
     ],
     seoTitle: "Basketball Court Flooring Manufacturer in India & Dubai \u2014 Outdoor & Indoor",
     seoDescription: "Outdoor acrylic and indoor PU basketball court flooring made in India by SOSICO. FIBA court dimensions, colour schemes and complete systems for schools, clubs and arenas across India, Dubai and the UAE.",
-    keywords: ["basketball court flooring", "outdoor basketball court construction", "basketball court India", "basketball court Dubai", "indoor basketball court flooring", "basketball court paint", "basketball court synthetic flooring"],
+    keywords: ["basketball court flooring", "outdoor basketball court material", "basketball court India", "basketball court Dubai", "indoor basketball court flooring", "basketball court paint", "basketball court synthetic flooring"],
     faqs: [
       { q: "What flooring is best for an outdoor basketball court?", a: "A hard-wearing acrylic system with UV-stable colour coats over a concrete base is the most common choice. It resists abrasion from heavy play and can be finished in any colour scheme." },
       { q: "What is the standard size of a basketball court?", a: "A FIBA basketball court measures 28 \u00d7 15 m, with additional run-off space around it recommended." },
@@ -143,7 +143,7 @@ export const sports: Sport[] = [
     ],
     seoTitle: "Synthetic Running Track Manufacturer in India & Dubai \u2014 PU Athletic Track",
     seoDescription: "Polyurethane synthetic running track systems made in India: PU binders, SBR and EPDM granules, sandwich and spray-coat tracks for schools, universities and stadiums in India, Dubai and the UAE.",
-    keywords: ["synthetic running track", "athletic track manufacturer", "PU running track India", "running track flooring", "sandwich running track", "EPDM running track", "athletic track Dubai", "synthetic track construction"],
+    keywords: ["synthetic running track", "athletic track manufacturer", "PU running track India", "running track flooring", "sandwich running track", "EPDM running track", "athletic track Dubai", "synthetic track material"],
     faqs: [
       { q: "What is a synthetic running track made of?", a: "Most synthetic tracks combine a rubber base mat (SBR granules bound with polyurethane binder) with a polyurethane wear layer, often broadcast with EPDM granules for grip and colour." },
       { q: "What is the difference between sandwich and spray-coat tracks?", a: "A spray-coat track sprays a PU and EPDM texture over a porous rubber mat \u2014 economical for schools. A sandwich track seals the mat and adds a solid self-levelling PU layer, giving a more durable, competition-grade surface." },

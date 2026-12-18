@@ -105,7 +105,7 @@ export const marketUae: Market = {
   climate: [
     { title: "Extreme surface heat", text: "Lighter court colours and UV-stable binders reduce heat build-up and fading under strong Gulf sun." },
     { title: "Sand & wind", text: "Textured colour coats and EPDM wear layers are chosen for abrasion resistance where sand is blown onto courts." },
-    { title: "Cool-hour installation", text: "Application windows are planned for early mornings and cooler months so coats cure correctly." },
+    { title: "Cool-hour application", text: "Our application guidance recommends early mornings and cooler months so your contractor's coats cure correctly." },
   ],
   supply: [
     { k: "Shipping", v: "Container loads from India to Jebel Ali and other UAE ports" },
