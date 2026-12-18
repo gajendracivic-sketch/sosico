@@ -93,7 +93,7 @@ function ProductCard({ product: p, index, onOpen }: { product: Product; index: n
       <div className="relative h-52 overflow-hidden">
         <MaterialSwatch kind={p.swatch} color={p.swatchColor} seed={p.slug} active={hover} className="absolute inset-0" />
         <div className="absolute inset-0 bg-gradient-to-r from-navy/70 via-navy/10 to-transparent" />
-        <motion.div className="absolute bottom-0 right-4 h-44 w-36" animate={{ y: hover ? -6 : 0, rotate: hover ? -2 : 0 }} transition={{ type: "spring", stiffness: 200, damping: 18 }}>
+        <motion.div className="absolute -bottom-1 right-3 h-[200px] w-[174px]" animate={{ y: hover ? -6 : 0, rotate: hover ? -2 : 0 }} transition={{ type: "spring", stiffness: 200, damping: 18 }}>
           <DrumRender product={p} className="h-full w-full drop-shadow-2xl" />
         </motion.div>
         <div className="absolute left-5 top-5">
