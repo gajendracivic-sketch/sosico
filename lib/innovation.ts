@@ -11,7 +11,7 @@ export type Innovation = {
   name: string;
   category: string;
   stage: Stage;
-  icon: "sun" | "leaf" | "recycle" | "roll" | "droplet" | "moon" | "shield" | "cloud";
+  icon: "sun" | "leaf" | "recycle" | "roll" | "droplet" | "moon" | "shield" | "cloud" | "track" | "layers" | "turf" | "palette";
   problem: string;
   solution: string;
   indiaGap: string;
@@ -22,6 +22,56 @@ export type Innovation = {
 export const stageOrder: Stage[] = ["Concept", "R&D", "Lab trials", "Pilot"];
 
 export const innovations: Innovation[] = [
+  {
+    slug: "full-pur",
+    name: "SOSICO Full-PUR Pro™",
+    category: "Seamless Full-PUR competition track system",
+    stage: "Pilot",
+    icon: "track",
+    problem:
+      "Full-PUR (solid, non-porous) tracks are the premium construction for competition stadiums, but in India the complete system is usually imported and installed by overseas brands at high cost.",
+    solution:
+      "A complete, single-source Full-PUR system made in India: PU primer, self-levelling solid PU base layer, structured PU top layer with virgin EPDM, and PU line paint — all chemically matched.",
+    indiaGap: "Complete Full-PUR competition track systems are largely imported; Indian projects mostly use spray-coat or sandwich tracks.",
+    targets: ["World Athletics track & runway performance range", "Seamless, impermeable, low-maintenance surface", "Lower cost than imported systems"],
+    sdg: ["SDG 9 · Industry & innovation", "SDG 3 · Health", "SDG 8 · Decent work"],
+  },
+  {
+    slug: "colour-track",
+    name: "SOSICO ChromaTrack™",
+    category: "Aliphatic full-colour track wear layer",
+    stage: "R&D",
+    icon: "palette",
+    problem: "Blue, grey and custom-colour tracks fade or yellow quickly when built with standard aromatic PU.",
+    solution: "A UV-stable aliphatic PU wear layer and coloured EPDM combination that keeps bright stadium colours true for years.",
+    indiaGap: "UV-stable colour track wear layers for blue / designer tracks are mostly imported speciality products.",
+    targets: ["Non-yellowing under Indian UV", "Custom stadium colours", "Spike-resistant wear layer"],
+    sdg: ["SDG 9 · Industry & innovation", "SDG 12 · Responsible production"],
+  },
+  {
+    slug: "combi-elastic",
+    name: "SOSICO CombiFlex™",
+    category: "Combi-elastic indoor PU sports floor",
+    stage: "R&D",
+    icon: "layers",
+    problem: "Multi-sport indoor halls need both area-elastic comfort for basketball and point-elastic response for badminton and volleyball.",
+    solution: "A layered indoor system combining a load-spreading PU layer over an elastic pad, finished with matte PU — one seamless floor for many sports.",
+    indiaGap: "Combi-elastic seamless indoor systems are mostly specified as imported brands for national-level arenas.",
+    targets: ["EN 14904 performance for multi-sport", "Seamless & hygienic", "Indian-made at lower cost"],
+    sdg: ["SDG 3 · Health", "SDG 4 · Quality education"],
+  },
+  {
+    slug: "e-layer",
+    name: "SOSICO E-Layer™",
+    category: "In-situ elastic layer for artificial turf",
+    stage: "Concept",
+    icon: "turf",
+    problem: "Hockey and football turf need a shock-absorbing layer underneath; prefabricated pads are usually imported.",
+    solution: "A machine-laid rubber-and-PU elastic layer poured on site under synthetic turf, giving consistent shock absorption across the pitch.",
+    indiaGap: "In-situ elastic layers for turf pitches are typically installed with imported binders and pads.",
+    targets: ["Shock absorption for FIH / FIFA turf systems", "Seamless, permeable base", "Long life under turf replacement"],
+    sdg: ["SDG 3 · Health", "SDG 11 · Sustainable cities"],
+  },
   {
     slug: "coolcourt",
     name: "SOSICO CoolCourt™",

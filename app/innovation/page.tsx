@@ -7,12 +7,12 @@ import Reveal from "@/components/ui/Reveal";
 import Photo from "@/components/ui/Photo";
 import PipelineGrid from "@/components/innovation/PipelineGrid";
 import CourtHealthCheck from "@/components/innovation/CourtHealthCheck";
-import { makeInIndia } from "@/lib/innovation";
+import { innovations, makeInIndia } from "@/lib/innovation";
 
 export const metadata: Metadata = {
   title: "Innovation Lab — New Sports Surface Technologies for India",
   description:
-    "SOSICO's R&D pipeline: cool-roof court coatings, castor-oil bio-based PU binders, recycled-rubber cushion coats, prefabricated track rolls and more — plus a free Court Health Check tool.",
+    "SOSICO's R&D pipeline: Full-PUR competition track systems, cool-roof court coatings, castor-oil bio-based PU binders, recycled-rubber cushion coats, prefabricated track rolls and more — plus a free Court Health Check tool.",
 };
 
 const tools = [
@@ -56,7 +56,7 @@ export default function InnovationPage() {
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <SectionHeading
             eyebrow="R&D pipeline"
-            title="Eight technologies we are developing."
+            title={`${innovations.length} technologies we are developing.`}
             intro="Each project starts from a real problem on Indian sites. Stages are shown honestly — none of these is on sale yet. Partners, institutes and pilot sites are welcome to work with us."
           />
           <div className="mt-12">

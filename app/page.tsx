@@ -82,7 +82,7 @@ export default function Home() {
             <SectionHeading
               eyebrow="SOSICO Innovation Lab"
               title="Building the sports surfaces India still imports."
-              intro="Cool-roof court coatings, castor-oil bio-binders, recycled-rubber cushion coats and more — new materials engineered for Indian heat and monsoon, made with local raw materials."
+              intro="Full-PUR competition tracks, combi-elastic indoor floors, cool-roof court coatings, castor-oil bio-binders, recycled-rubber cushion coats and more — new materials engineered for Indian heat and monsoon, made with local raw materials."
             />
             <Reveal>
               <Link href="/innovation" className="group flex items-center gap-1.5 font-semibold text-court">

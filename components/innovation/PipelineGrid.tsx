@@ -1,4 +1,4 @@
-import { Cloud, Droplet, Leaf, Moon, Recycle, ScrollText, ShieldCheck, Sun } from "lucide-react";
+import { Cloud, Droplet, Footprints, Layers, Leaf, Moon, Palette, Recycle, ScrollText, ShieldCheck, Sprout, Sun } from "lucide-react";
 import Reveal from "@/components/ui/Reveal";
 import { innovations, stageOrder, type Innovation } from "@/lib/innovation";
 
@@ -11,6 +11,10 @@ const icons: Record<Innovation["icon"], typeof Sun> = {
   moon: Moon,
   shield: ShieldCheck,
   cloud: Cloud,
+  track: Footprints,
+  layers: Layers,
+  turf: Sprout,
+  palette: Palette,
 };
 
 export function StageBar({ stage }: { stage: Innovation["stage"] }) {
